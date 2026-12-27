@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Priyesh Srivastava, AI researcher and engineer</title>
+    <meta name="description" content="Priyesh Srivastava is an AI researcher and engineer in Bengaluru. Research, products and agents, told as one journey through real pictures of space." />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:title" content="Priyesh Srivastava, AI researcher and engineer" />
+    <meta property="og:description" content="There is nothing here. So why does everything bend around it?" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://priyeshs.me/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A person on a dark hill under a ring of bent light, with the name Priyesh Srivastava below." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="preload" as="fetch" href="./img/deepfield.webp" crossorigin />
+    <script>
+      // The journey needs a web server and its script. Without them this stays an ordinary page.
+      if (location.protocol !== "file:") {
+        const page = document.documentElement;
+        page.classList.add("live");
+        // It did not arrive, or this browser is too old to read it.
+        addEventListener("error", (e) => (e.target.tagName === "SCRIPT" || e.error instanceof SyntaxError) && page.classList.remove("live"), true);
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-0y8P7Uhq.js"></script>
+    <link rel="stylesheet" href="./assets/index-Bqrnubv1.css">
+  </head>
+  <body>
+    <a class="skip" href="./log.html">Skip the journey and read the field log</a>
+    <canvas id="sky" aria-hidden="true"></canvas>
+
+    <header>
+      <a class="name" href="#gap">Priyesh Srivastava</a>
+      <div class="controls">
+        <button id="drift" type="button" aria-pressed="false">Drift</button>
+        <button id="sound" type="button" aria-pressed="false">Sound</button>
+        <a href="./log.html">Field log</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="gap" data-place="gap">
+        <h1>Priyesh Srivastava <span>AI researcher and engineer</span></h1>
+        <div class="where" data-shade="0.78" data-cue="0.12 0.3 1.15 1.35">
+          <h2>The gap</h2>
+          <p>Hubble photographed the galaxies. The bending is <span class="moving">worked out here, live.</span><span class="quiet">simulated.</span></p>
+          <p class="credit">NASA, ESA, G. Illingworth, D. Magee, and P. Oesch (University of California, Santa Cruz), R. Bouwens (Leiden University), and the HUDF09 Team</p>
+        </div>
+        <img class="still" src="./stills/gap.webp" loading="lazy" width="1440" height="900" alt="A person seen from behind on dark ground, facing a thin ring of light in a sky full of galaxies." />
+        <div class="block low" data-pull="0.02 0.26">
+          <p class="say" data-cue="-1 -0.9 0.2 0.36" data-intro="3.0 4.1">There is nothing here.</p>
+        </div>
+        <div class="block low" data-pull="0.02 0.26">
+          <p class="say" data-cue="0.3 0.46 0.82 1.02">So why does everything bend around it?</p>
+        </div>
+      </section>
+
+      <section id="home" data-place="home">
+        <div class="where" data-shade="0.78" data-cue="0.3 0.55 1.75 1.95">
+          <h2>Home</h2>
+          <p>Southern India at night, photographed from the International Space Station.</p>
+          <p class="credit">NASA/Anil Menon</p>
+        </div>
+        <img class="still" src="./stills/home.webp" loading="lazy" width="1440" height="900" alt="Southern India at night from orbit, drawn in lamps, under a thin red band of air." />
+        <div class="block foot" data-pull="0 0.16">
+          <p class="say" data-cue="0.72 0.92 1.52 1.7">This is where I was looking&nbsp;from.</p>
+          <div class="work" data-cue="0.92 1.1 1.52 1.68">
+            <h3>Bengaluru</h3>
+            <p>B.Tech in Computer Science and Engineering, specialising in AI and Machine Learning, at Presidency University. Since 2023.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="cliffs" data-place="cliffs">
+        <div class="where" data-shade="0.78" data-cue="0.12 0.3 2.62 2.8">
+          <h2>The cliffs</h2>
+          <p class="turn" data-turn="1.7"><span>The Carina Nebula, 7,600 light-years away, imagined as an eye might see it.</span><span>The Carina Nebula, 7,600 light-years away, as the Webb telescope sees it, in infrared.</span></p>
+          <p class="credit">NASA, ESA, CSA, STScI</p>
+        </div>
+        <img class="still" src="./stills/cliffs.webp" loading="lazy" width="1440" height="900" alt="A person on a ridge of glowing orange dust under a blue sky full of stars, the Carina Nebula." />
+        <div class="block right" data-pull="0.3 0.6" data-shade="0.86">
+          <p class="say" data-cue="1.42 1.6 2.48 2.64">The dust was never empty.</p>
+          <p class="say" data-cue="1.66 1.84 2.5 2.66">It needed a different kind of light.</p>
+          <article class="work" data-cue="1.9 2.08 2.48 2.62">
+            <h3>Build Fast with AI</h3>
+            <p class="role">Generative AI Intern, June to July 2025</p>
+            <p>Four agents working together in LangGraph, and a chatbot that searches documents by meaning. Retrieval takes 35% less time.</p>
+            <p><a href="./log.html#build-fast">More in the field log</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="deepfield" data-place="deepfield">
+        <div class="where" data-shade="0.78" data-cue="0.12 0.3 1.95 2.1">
+          <h2>The deep field</h2>
+          <p>About 5,500 galaxies in a patch of sky far smaller than the full Moon. Hubble gathered this light over ten years.</p>
+          <p class="credit">NASA, ESA, G. Illingworth, D. Magee, and P. Oesch (University of California, Santa Cruz), R. Bouwens (Leiden University), and the HUDF09 Team</p>
+        </div>
+        <img class="still" src="./stills/deepfield.webp" loading="lazy" width="1440" height="900" alt="A person sitting on a dark hill under thousands of galaxies, some of them held in thin frames." />
+        <div class="block left" data-pull="0.1 0.3" data-shade="0.93">
+          <p class="say" data-cue="0.12 0.3 1.86 2.02">Choose the emptiest patch of&nbsp;sky.</p>
+          <p class="say" data-cue="0.52 0.72 1.88 2.04">Keep looking.</p>
+          <article class="work" data-cue="1.12 1.32 1.86 2.0">
+            <h3>Nasiwak Services India</h3>
+            <p class="role">Data Scientist Intern, July to October 2025</p>
+            <p>Object detection at 97% mAP@50, and document reading at 99.2% accuracy.</p>
+            <p>Two projects look as closely: an agent that inspects medical devices from images, and one that reasons across medical documents and scans.</p>
+            <p><a href="./log.html#nasiwak">More in the field log</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="cluster" data-place="cluster">
+        <div class="where" data-shade="0.78" data-cue="0.12 0.3 2.35 2.55">
+          <h2>The cluster</h2>
+          <div class="turn" data-turn="1.32">
+            <div>
+              <p>NGC 6535, 22,000 light-years away. The stars are placed from Hubble’s picture. Their depth is imagined.</p>
+              <p class="credit">ESA/Hubble &amp; NASA. Acknowledgement: Gilles Chapdelaine</p>
+            </div>
+            <div>
+              <p>City lights, from NASA’s map of the Earth at night.</p>
+              <p class="credit">NASA Black Marble 2016, through NASA’s Global Imagery Browse Services (GIBS)</p>
+            </div>
+          </div>
+        </div>
+        <img class="still" src="./stills/cluster.webp" loading="lazy" width="1440" height="900" alt="The Earth at night, every city a small warm light." />
+        <div class="block left" data-pull="0 0">
+          <p class="say" data-cue="0.1 0.28 0.86 1.02">From far away it is a&nbsp;number.</p>
+        </div>
+        <div class="block left" data-pull="0 0.1">
+          <p class="say" data-cue="1.22 1.42 2.2 2.36">Up close, every light is somebody’s room for the&nbsp;night.</p>
+          <article class="work" data-cue="1.5 1.7 2.2 2.34">
+            <h3>Coast to Coast Journeys</h3>
+            <p class="role">AI Full Stack Web Developer Intern, February to August 2026</p>
+            <p>A booking site with more than 2.5 million live properties. Booking queries take 40% less time, and confirmations go out to more than 2,500 users.</p>
+            <p><a href="./log.html#coast-to-coast">More in the field log</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="pulsar" data-place="pulsar">
+        <div class="where" data-shade="0.78" data-cue="0.12 0.3 2.42 2.6">
+          <h2>The pulsar</h2>
+          <p>The Crab Nebula, seen by Hubble. The pulsar in it is simulated and slowed down: the real one turns 30 times a second.</p>
+          <p class="credit">NASA, ESA and Allison Loll/Jeff Hester (Arizona State University). Acknowledgement: Davide De Martin (ESA/Hubble). Centre: ESA/Hubble &amp; NASA. Acknowledgement: Mahdi Zamani</p>
+        </div>
+        <img class="still" src="./stills/pulsar.webp" loading="lazy" width="1440" height="900" alt="A pulsar inside the Crab Nebula, its two beams crossing the wreck of the star." />
+        <div class="block left high" data-pull="0.3 0" data-shade="0.86" data-reach="0.42">
+          <p class="say storm" data-cue="0.42 0.62 1.42 1.58">Most of what arrives is&nbsp;noise.</p>
+        </div>
+        <div class="block left" data-pull="0.3 0">
+          <p class="say beat" data-cue="1.58 1.76 2.34 2.5">The beat is underneath.</p>
+          <article class="work" data-cue="1.8 1.98 2.32 2.46">
+            <h3>Fusion Error Loss: A Tunable Loss Function for Robust Regression</h3>
+            <p class="role">Paper, accepted at IEEE ASIACONF 2026, Pune</p>
+            <p>How a model can learn well from data when some of it is&nbsp;bad.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="darkmatter" data-place="darkmatter">
+        <div class="where" data-shade="0.78" data-cue="0.12 0.3 1.8 2.0">
+          <h2>Dark matter</h2>
+          <p>In blue, Webb’s map of something that gives off no light. It was found by the way it bends the light of nearly 800,000 galaxies.</p>
+          <p class="credit">NASA/STScI/J. DePasquale/A. Pagan</p>
+        </div>
+        <img class="still" src="./stills/darkmatter.webp" loading="lazy" width="1440" height="900" alt="A person drifting among galaxies, with blue clouds of unseen mass between them." />
+        <div class="block left" data-pull="0 0">
+          <p class="say" data-cue="0.5 0.7 1.68 1.84">Everyone was watching the bright&nbsp;part.</p>
+          <article class="work" data-cue="0.92 1.12 1.66 1.8">
+            <h3>Beyond the Smart Contract: An Empirical Taxonomy of <span class="nb">AI-Enabled</span> and Infrastructure Layer Attacks on DeFi</h3>
+            <p class="role">Paper, accepted at IEEE iGET 2026, Irvine</p>
+            <p>The contract is the bright part. The paper studies the attacks that come from what surrounds it.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="worlds" data-place="worlds">
+        <div class="where" data-shade="0.78" data-cue="0.12 0.3 2.2 2.4">
+          <h2>Five worlds</h2>
+          <p>Imagined. One world for each agent, and only gravity to keep them in line.</p>
+        </div>
+        <img class="still" src="./stills/worlds.webp" loading="lazy" width="1440" height="900" alt="Five worlds on their orbits around a small warm star." />
+        <div class="block top" data-pull="0 0">
+          <p class="say" data-cue="0.22 0.42 1.02 1.18">An agent that can spend money needs something stronger than a&nbsp;promise.</p>
+        </div>
+        <div class="block top pair" data-pull="0 0">
+          <article class="work" data-cue="1.16 1.34 2.12 2.28">
+            <h3>Autonomous Agentic AI Ecosystem</h3>
+            <p>Five agents, each with one job, deployed on Masumi Mainnet with payments on the blockchain.</p>
+            <p><a href="./log.html#ecosystem">More in the field log</a></p>
+          </article>
+          <article class="work" data-cue="1.28 1.46 2.12 2.28">
+            <h3>Praxis: <span class="nb">Effect-Bound</span> Authorization for Autonomous Agents with <span class="nb">On-Chain</span> Transactional Authority</h3>
+            <p class="role">Paper, accepted at IEEE ICDLT 2026, Alcobaça</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="puppis" data-place="puppis">
+        <div class="where" data-shade="0.78" data-cue="0.12 0.3 1.7 1.9">
+          <h2>The slow pulse</h2>
+          <p>RS Puppis, about 6,500 light-years away, seen by Hubble. Its light does travel through the dust like this.<span class="moving"> The movement here is simulated and sped up.</span></p>
+          <p class="credit">NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-Hubble/Europe Collaboration. Acknowledgment: H. Bond (STScI and Penn State University)</p>
+        </div>
+        <img class="still" src="./stills/puppis.webp" loading="lazy" width="1440" height="900" alt="A person sitting in front of the star RS Puppis, wrapped in a shell of lit dust." />
+        <div class="block left" data-pull="0.26 0.04">
+          <p class="say" data-cue="0.3 0.48 1.58 1.74">This star has a pulse.</p>
+          <p class="say" data-cue="0.56 0.74 1.6 1.76">It takes six weeks to beat&nbsp;once.</p>
+          <article class="work" data-cue="1.0 1.18 1.56 1.7">
+            <h3><span class="nb">CardioVision-Surv:</span> A Systematic Review of Longitudinal Deep Learning and Temporal Transformers for Heart Failure Progression Forecasting</h3>
+            <p class="role">Paper, accepted at ICDSG 2026, Bali</p>
+            <p>A review of how deep learning can forecast the course of heart failure over&nbsp;time.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="return" data-place="return">
+        <div class="where" data-shade="0.78" data-cue="0.05 0.25 3.16 3.34">
+          <h2>The return</h2>
+          <p class="turn" data-turn="1.55"><span>The same place as before. Watch the stars beside it.</span><span>A black hole, simulated.<span class="moving"> Your browser is following light through curved space, one ray for every pixel.</span></span></p>
+          <p class="credit">Galaxies: NASA, ESA, G. Illingworth, D. Magee, and P. Oesch (University of California, Santa Cruz), R. Bouwens (Leiden University), and the HUDF09 Team</p>
+        </div>
+        <img class="still" src="./stills/return.webp" loading="lazy" width="1440" height="900" alt="A black hole, its glowing disc bent over the top and under the bottom at once." />
+        <div class="block low three" data-pull="0.03 0.25">
+          <p class="say"><span data-cue="0.6 0.72 1.36 1.48">A,</span> <span data-cue="0.9 1.02 1.38 1.5">then B,</span> <span data-cue="1.2 1.32 1.4 1.52">then&nbsp;C.</span></p>
+        </div>
+        <div class="block mid" data-pull="0 0.12">
+          <p class="say" data-cue="2.84 2.98 3.2 3.34">It never showed itself.</p>
+          <p class="say" data-cue="2.98 3.1 3.22 3.36">It didn’t have to.</p>
+        </div>
+        <div class="block mid" data-pull="0 0.12" data-shade="0.9">
+          <article class="work award" data-cue="3.32 3.48 3.92 4.06">
+            <h3>Best Research Paper</h3>
+            <p class="role">IEEE CICT 2026, IIITDM Kurnool</p>
+            <h4>Early Detection of Polymorphic Malware Using <span class="nb">Run-Length</span> Compression and <span class="nb">Second-Order</span> Markov Chains</h4>
+            <p class="role">Priyesh Srivastava and Alamelu Mangai Jothidurai</p>
+            <p>Polymorphic malware rewrites itself each time it spreads, so its appearance tells you nothing. But it still has to act. The method removes repeated noise and reads what is left three steps at a time. It keeps 15,000 of 531,441 possible patterns. From the first 500 actions alone, it comes within about three points of its best accuracy.</p>
+            <p><a href="./log.html#cict">More in the field log</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="orbit" data-place="orbit">
+        <div class="where" data-shade="0.78" data-cue="0.3 0.5 1.62 1.76">
+          <h2>The orbit</h2>
+          <p>Every place on the way here.<span class="moving"> Choose one to go back.</span></p>
+        </div>
+        <img class="still" src="./stills/orbit.webp" loading="lazy" width="1440" height="900" alt="The whole path seen from above: an ellipse around the black hole, with every place on it." />
+        <div class="block inside" data-pull="0.3 0" data-shade="0.9">
+          <p class="say" data-cue="0.98 1.14 1.6 1.74">Planet is the Greek word for wanderer.</p>
+          <p class="say" data-cue="1.24 1.4 1.62 1.76">They looked lost. They were in&nbsp;orbit.</p>
+        </div>
+        <div class="where pale" data-shade="0.3" data-cue="2.02 2.2 2.44 2.54">
+          <h2>One speck</h2>
+          <p>The Earth from six billion kilometres away. Voyager 1 took this picture on 14 February 1990, shortly before its cameras were turned off for good.</p>
+          <p class="credit">NASA/JPL-Caltech</p>
+        </div>
+        <img class="still" src="./stills/speck.webp" loading="lazy" width="1440" height="900" alt="Darkness, a faint band of scattered sunlight, and in it one pale blue dot: the Earth." />
+        <img class="still" src="./stills/lamp.webp" loading="lazy" width="1440" height="900" alt="A person under a street lamp at night, turned towards us, waving." />
+        <div class="block end" data-pull="0 0" data-shade="0.62">
+          <div class="work" data-cue="3.62 3.82 99 100">
+            <h2>Now</h2>
+            <p class="now">AI Researcher Intern at HeyElsa&nbsp;AI.</p>
+            <ul>
+              <li><a href="mailto:priyesh71sri@gmail.com">priyesh71sri@gmail.com</a></li>
+              <li><a href="https://github.com/Priyesh29sri">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/priyesh-srivastava-432942231/">LinkedIn</a></li>
+              <li><a href="./log.html">Field log</a></li>
+            </ul>
+          </div>
+          <div class="you" data-cue="4.06 4.24 99 100">
+            <p class="line">You moved too.</p>
+            <p id="yours">The blue line is yours. It swings wide where you stayed and keeps close where you hurried. It is drawn in your browser and goes nowhere else.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="labels" aria-hidden="true"></div>
+    <nav id="beads" aria-label="Go back to a place"></nav>
+    <p id="hint"><span>Scroll to walk</span></p>
+    <p id="waiting" role="status"></p>
+    <nav id="map" aria-label="Places"></nav>
+    <div id="way" aria-hidden="true"></div>
+    <div id="ring" aria-hidden="true"></div>
+  </body>
+</html>
